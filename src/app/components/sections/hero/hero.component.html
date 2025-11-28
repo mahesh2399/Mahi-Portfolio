@@ -1,0 +1,53 @@
+<div class="hero" @fadeInUp>
+  <div class="hero__content" *ngIf="profile$ | async as profile">
+    <p class="hero__eyebrow">
+      {{ profile.location }} · {{ profile.experienceYears }}+ years experience
+    </p>
+    <h1>
+      {{ profile.name }}
+      <span>{{ profile.title }}</span>
+    </h1>
+    <p class="hero__summary">
+      {{ profile.summary }}
+    </p>
+
+    <ul class="hero__focus">
+      <li class="chip" *ngFor="let focus of profile.focusAreas">
+        {{ focus }}
+      </li>
+    </ul>
+
+    <div class="hero__cta">
+      <button class="btn primary" (click)="scrollTo('projects')">
+        View featured projects
+      </button>
+      <button class="btn ghost" (click)="contact(profile.email)">
+        Let’s build together
+      </button>
+    </div>
+
+    <div class="hero__availability glass">
+      <div>
+        <p class="label">Availability</p>
+        <p>{{ profile.availability }}</p>
+      </div>
+      <div>
+        <p class="label">Contact</p>
+        <p>{{ profile.email }}</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero__highlights" @staggerList>
+    <article
+      class="highlight glass stagger-item"
+      *ngFor="let highlight of highlights$ | async"
+      [style.--highlight-accent]="highlight.accent"
+      @fadeInScale
+    >
+      <div class="orbit"></div>
+      <h3>{{ highlight.title }}</h3>
+      <p>{{ highlight.detail }}</p>
+    </article>
+  </div>
+</div>

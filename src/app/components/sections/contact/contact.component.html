@@ -1,0 +1,18 @@
+<div class="contact-card glass" @fadeInScale *ngIf="profile$ | async as profile">
+  <div class="content">
+    <p class="eyebrow">Let’s collaborate</p>
+    <h3>Ready for Angular 16 projects, hybrid apps, and cloud rollouts.</h3>
+    <p>
+      I love transforming strategy decks into living, animated interfaces. Drop
+      me a note and we’ll build something bold.
+    </p>
+  </div>
+  <div class="actions">
+    <button class="btn primary" (click)="openLink('email', profile.email)">
+      {{ profile.email }}
+    </button>
+    <button class="btn ghost" (click)="openLink('phone', profile.phone)">
+      {{ profile.phone }}
+    </button>
+  </div>
+</div>

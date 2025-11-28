@@ -1,0 +1,36 @@
+.education-card {
+  margin-top: 2rem;
+  padding: 1.75rem;
+  border-radius: 1.5rem;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(12, 15, 28, 0.7);
+
+  .period {
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    margin-bottom: 0.35rem;
+  }
+
+  h3 {
+    margin: 0;
+    color: var(--text-bright);
+  }
+
+  .school {
+    color: var(--text-muted);
+    margin-top: 0.25rem;
+  }
+
+  .focus {
+    color: var(--text-muted);
+  }
+
+  ul {
+    margin: 1rem 0 0;
+    padding-left: 1rem;
+    color: var(--text-muted);
+    line-height: 1.5;
+  }
+}

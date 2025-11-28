@@ -1,0 +1,72 @@
+.projects-grid {
+  margin-top: 2.5rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.project-card {
+  padding: 1.5rem;
+  border-radius: 1.5rem;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: radial-gradient(
+      circle at top right,
+      rgba(255, 255, 255, 0.1),
+      transparent 60%
+    ),
+    rgba(10, 12, 22, 0.7);
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  transition: transform 220ms ease, border-color 220ms ease,
+    box-shadow 220ms ease;
+
+  &.active {
+    border-color: var(--project-theme);
+    box-shadow: 0 22px 45px rgba(0, 0, 0, 0.35);
+    transform: translateY(-6px);
+  }
+}
+
+.project-card__badge {
+  display: inline-flex;
+  padding: 0.3rem 0.8rem;
+  border-radius: 999px;
+  font-size: 0.7rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #020203;
+  background: var(--project-theme);
+  margin-bottom: 0.9rem;
+}
+
+.company {
+  margin: 0;
+  color: var(--text-muted);
+}
+
+.description,
+.impact {
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+.metrics {
+  margin: 1rem 0;
+  padding-left: 1.1rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+.stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+
+  span {
+    padding: 0.35rem 0.7rem;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.09);
+    font-size: 0.8rem;
+  }
+}

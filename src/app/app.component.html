@@ -1,0 +1,48 @@
+<div class="stellar-bg" aria-hidden="true">
+  <div class="bg-grid"></div>
+  <div class="bg-glow glow-one"></div>
+  <div class="bg-glow glow-two"></div>
+  <div class="bg-glow glow-three"></div>
+</div>
+
+<div class="app-shell">
+  <app-navbar [sections]="sections"></app-navbar>
+
+  <main>
+    <section id="home" class="section hero-section">
+      <app-hero></app-hero>
+      <div class="scroll-pill" aria-hidden="true">
+        <span></span>
+        <p>Scroll</p>
+      </div>
+    </section>
+
+    <section id="experience" class="section">
+      <app-experience></app-experience>
+    </section>
+
+    <section id="projects" class="section">
+      <app-projects></app-projects>
+    </section>
+
+    <section id="skills" class="section">
+      <app-skills></app-skills>
+    </section>
+
+    <section id="education" class="section">
+      <app-education></app-education>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <app-contact></app-contact>
+    </section>
+  </main>
+
+  <footer class="app-footer">
+    <p>© {{ currentYear }} Mahesh R · Crafted with Angular 16 + NgRx</p>
+    <div class="footer-actions">
+      <a class="pill" href="mailto:mahesh.r2399@gmail.com">Email</a>
+      <a class="pill" href="tel:+919087965618">Call</a>
+    </div>
+  </footer>
+</div>

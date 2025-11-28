@@ -1,0 +1,22 @@
+<nav class="nav glass">
+  <div class="logo">
+    <span>MR</span>
+    <p>Mahesh R</p>
+  </div>
+
+  <button class="menu-toggle" (click)="toggleMenu()">
+    <span></span>
+    <span></span>
+  </button>
+
+  <ul [class.open]="menuOpen">
+    <li *ngFor="let section of sections">
+      <button
+        [class.active]="(activeSection$ | async) === section.id"
+        (click)="scrollTo(section.id)"
+      >
+        {{ section.label }}
+      </button>
+    </li>
+  </ul>
+</nav>

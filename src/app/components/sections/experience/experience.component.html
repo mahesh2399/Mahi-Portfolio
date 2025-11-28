@@ -1,0 +1,35 @@
+<app-section-title
+  eyebrow="Impact in Teams"
+  title="Experience designing performant, stateful platforms"
+  description="From document ecosystems to consumer marketplaces, I combine Angular + NgRx rigor with backend craftsmanship."
+></app-section-title>
+
+<div class="experience-grid" @staggerList>
+  <article
+    class="experience-card glass stagger-item"
+    *ngFor="let job of experiences$ | async"
+    (mouseenter)="selectExperience(job.company)"
+    (focus)="selectExperience(job.company)"
+    tabindex="0"
+    [style.borderColor]="job.theme"
+    [class.active]="(activeCompany$ | async) === job.company"
+  >
+    <header>
+      <p class="period">{{ job.period }}</p>
+      <h3>{{ job.role }}</h3>
+      <p class="company">{{ job.company }} · {{ job.location }}</p>
+    </header>
+
+    <p class="impact">{{ job.impact }}</p>
+
+    <ul>
+      <li *ngFor="let achievement of job.achievements">
+        {{ achievement }}
+      </li>
+    </ul>
+
+    <footer>
+      <span class="stack" *ngFor="let tech of job.stack">{{ tech }}</span>
+    </footer>
+  </article>
+</div>

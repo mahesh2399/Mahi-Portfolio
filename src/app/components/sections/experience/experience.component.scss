@@ -1,0 +1,69 @@
+.experience-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2.5rem;
+}
+
+.experience-card {
+  padding: 1.75rem;
+  border-radius: 1.25rem;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: transform 220ms ease, border-color 220ms ease,
+    box-shadow 220ms ease;
+  position: relative;
+  isolation: isolate;
+
+  &.active {
+    border-color: rgba(255, 255, 255, 0.7);
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.35);
+  }
+
+  header {
+    margin-bottom: 1rem;
+  }
+
+  .period {
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    font-size: 0.7rem;
+    color: var(--text-muted);
+    margin: 0 0 0.25rem 0;
+  }
+
+  h3 {
+    margin: 0;
+    font-size: 1.4rem;
+    color: var(--text-bright);
+  }
+
+  .company {
+    color: var(--text-muted);
+    margin: 0.2rem 0 0;
+  }
+
+  .impact {
+    color: var(--text-muted);
+    line-height: 1.6;
+  }
+
+  ul {
+    margin: 1rem 0;
+    padding-left: 1.1rem;
+    color: var(--text-muted);
+    line-height: 1.5;
+  }
+
+  footer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+}
+
+.stack {
+  border-radius: 999px;
+  padding: 0.35rem 0.75rem;
+  background: rgba(255, 255, 255, 0.08);
+  font-size: 0.8rem;
+}

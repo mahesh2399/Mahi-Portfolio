@@ -1,0 +1,19 @@
+<app-section-title
+  eyebrow="Foundations"
+  title="Education rooted in cloud & security"
+  description="Beyond coursework, I mentored peers and delivered research on secure storage pipelines."
+></app-section-title>
+
+<div class="education-card glass" *ngFor="let edu of education$ | async" @fadeInUp>
+  <div>
+    <p class="period">{{ edu.period }}</p>
+    <h3>{{ edu.degree }}</h3>
+    <p class="school">{{ edu.school }}</p>
+  </div>
+  <p class="focus">{{ edu.focus }}</p>
+  <ul>
+    <li *ngFor="let achievement of edu.achievements">
+      {{ achievement }}
+    </li>
+  </ul>
+</div>

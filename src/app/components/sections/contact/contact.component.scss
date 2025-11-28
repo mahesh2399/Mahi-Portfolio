@@ -1,0 +1,63 @@
+.contact-card {
+  margin-top: 2rem;
+  padding: 2rem;
+  border-radius: 1.75rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: linear-gradient(
+    120deg,
+    rgba(84, 76, 255, 0.3),
+    rgba(12, 15, 28, 0.9)
+  );
+
+  .eyebrow {
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    font-size: 0.75rem;
+    color: var(--text-muted);
+  }
+
+  h3 {
+    margin: 0.5rem 0;
+    color: var(--text-bright);
+  }
+
+  p {
+    color: var(--text-muted);
+    margin: 0;
+  }
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  min-width: 220px;
+
+  .btn {
+    border: none;
+    border-radius: 999px;
+    padding: 0.85rem 1.25rem;
+    font-weight: 600;
+    cursor: pointer;
+
+    &.primary {
+      background: linear-gradient(
+        120deg,
+        var(--accent-cyan),
+        var(--accent-magenta)
+      );
+      color: #05060a;
+    }
+
+    &.ghost {
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      background: transparent;
+      color: var(--text-bright);
+    }
+  }
+}

@@ -1,0 +1,37 @@
+<app-section-title
+  eyebrow="Signature builds"
+  title="Animated products engineered for real users"
+  description="Each project blends rich UI, strong state management, and robust cloud foundations."
+  align="center"
+></app-section-title>
+
+<div class="projects-grid" @staggerList>
+  <article
+    class="project-card glass stagger-item"
+    *ngFor="let project of projects$ | async"
+    [style.--project-theme]="project.theme"
+    (mouseenter)="setActive(project.id)"
+    (focus)="setActive(project.id)"
+    tabindex="0"
+    [class.active]="(selectedProjectId$ | async) === project.id"
+  >
+    <div class="project-card__badge">
+      {{ project.category }}
+    </div>
+
+    <h3>{{ project.name }}</h3>
+    <p class="company">{{ project.company }}</p>
+    <p class="description">
+      {{ project.description }}
+    </p>
+    <p class="impact">{{ project.impact }}</p>
+
+    <ul class="metrics">
+      <li *ngFor="let metric of project.metrics">{{ metric }}</li>
+    </ul>
+
+    <div class="stack">
+      <span *ngFor="let tech of project.stack">{{ tech }}</span>
+    </div>
+  </article>
+</div>

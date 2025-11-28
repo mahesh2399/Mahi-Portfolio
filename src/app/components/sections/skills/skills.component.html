@@ -1,0 +1,21 @@
+<app-section-title
+  eyebrow="Superpowers"
+  title="A toolkit for full-stack storytelling"
+  description="State management depth meets polished UI systems and DevOps empathy."
+></app-section-title>
+
+<div class="skills-grid" @fadeInScale>
+  <article
+    class="skill-card glass"
+    *ngFor="let skill of skills$ | async"
+    [style.--skill-accent]="skill.accent"
+  >
+    <header>
+      <div class="accent"></div>
+      <h3>{{ skill.title }}</h3>
+    </header>
+    <ul>
+      <li *ngFor="let item of skill.items">{{ item }}</li>
+    </ul>
+  </article>
+</div>
